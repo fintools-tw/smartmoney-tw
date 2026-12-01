@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01 16:03:20 +0800",
+  "generatedAt": "2026-12-02 07:15:06 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
       "key": "^GSPC",
       "name": "S&P 500",
-      "price": 7344.73,
-      "change": 47.24,
-      "changePct": 0.65,
-      "date": "2026-11-30"
+      "price": 7404.2,
+      "change": 59.47,
+      "changePct": 0.81,
+      "date": "2026-12-01"
     },
     {
       "key": "^IXIC",
       "name": "NASDAQ",
-      "price": 24479.21,
-      "change": 349.71,
-      "changePct": 1.45,
-      "date": "2026-11-30"
+      "price": 24800.05,
+      "change": 320.84,
+      "changePct": 1.31,
+      "date": "2026-12-01"
     },
     {
       "key": "^DJI",
       "name": "道瓊工業",
-      "price": 50823.73,
-      "change": 48.79,
-      "changePct": 0.1,
-      "date": "2026-11-30"
+      "price": 50935.33,
+      "change": 111.6,
+      "changePct": 0.22,
+      "date": "2026-12-01"
     },
     {
       "key": "^SOX",
       "name": "費城半導體",
-      "price": 9438.71,
-      "change": 252.0,
-      "changePct": 2.74,
-      "date": "2026-11-30"
+      "price": 9883.19,
+      "change": 444.48,
+      "changePct": 4.71,
+      "date": "2026-12-01"
     }
   ],
   "taifexTX": {
@@ -53,13 +53,24 @@
     },
     "dateIso": "2026-11-30"
   },
-  "taiexMA": null,
+  "taiexMA": {
+    "current": 41540.04,
+    "date": "115/12/01",
+    "dateIso": "2026-12-01",
+    "ma5": 39862.98,
+    "ma10": 39090.42,
+    "ma20": 40582.97,
+    "above_ma5": true,
+    "above_ma10": true,
+    "above_ma20": true,
+    "samples": 22
+  },
   "signal": {
-    "light": "yellow",
-    "label": "訊號分歧",
-    "message": "參考訊號分歧，進場宜少量分批、控制部位並留意變盤。",
-    "bull": 2,
-    "total": 3
+    "light": "green",
+    "label": "環境偏多",
+    "message": "多數參考訊號偏多，環境偏多；仍建議分批進場、嚴控部位。",
+    "bull": 4,
+    "total": 5
   },
   "disclaimer": "本區塊為美股、台指期與均線等公開數據彙整，僅供參考，不構成投資建議。市場有風險，進出請自負盈虧。"
 }
