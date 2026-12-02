@@ -1,36 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02 12:45:48 +0800",
+  "generatedAt": "2026-12-02 16:00:28 +0800",
   "timezone": "Asia/Taipei",
   "index": {
     "code": "t00",
     "name": "發行量加權股價指數",
-    "price": 41154.13,
+    "price": 41252.01,
     "yesterday": 41540.04,
     "open": 42262.38,
     "high": 42655.36,
-    "low": 41051.57,
-    "change": -385.91,
-    "changePct": -0.93,
-    "time": "12:44:00",
+    "low": 40884.15,
+    "change": -288.03,
+    "changePct": -0.69,
+    "time": "13:33:00",
     "date": "20261202"
   },
   "historicalIndex": {
-    "date_roc": "115/12/01",
-    "volume_shares": 12604360605.0,
-    "volume_amount": 1042833122430.0,
-    "transactions": 4524685.0,
-    "close": 41540.04,
-    "change": 420.49
+    "date_roc": "115/12/02",
+    "volume_shares": 12365861881.0,
+    "volume_amount": 1019875488256.0,
+    "transactions": 4783382.0,
+    "close": 41252.01,
+    "change": -288.03
   },
   "dailyHistory": [
-    {
-      "date": "2026/10/19",
-      "close": 46822.08,
-      "change": -289.18,
-      "volume": 12253221834.0,
-      "transactions": 5507146.0
-    },
     {
       "date": "2026/10/20",
       "close": 46292.93,
@@ -233,25 +226,32 @@
       "change": 420.49,
       "volume": 12604360605.0,
       "transactions": 4524685.0
+    },
+    {
+      "date": "2026/12/02",
+      "close": 41252.01,
+      "change": -288.03,
+      "volume": 12365861881.0,
+      "transactions": 4783382.0
     }
   ],
   "institutional": {
-    "date": "20261201",
+    "date": "20261202",
     "data": {
       "自營商": {
-        "buy": 10479313266.0,
-        "sell": 11613407073.0,
-        "net": -1134093807.0
+        "buy": 10233309457.0,
+        "sell": 13446572344.0,
+        "net": -3213262887.0
       },
       "投信": {
-        "buy": 60694171070.0,
-        "sell": 36110345182.0,
-        "net": 24583825888.0
+        "buy": 43658681400.0,
+        "sell": 38757892914.0,
+        "net": 4900788486.0
       },
       "外資": {
-        "buy": 397197254090.0,
-        "sell": 395436568444.0,
-        "net": 1760685646.0
+        "buy": 385501719590.0,
+        "sell": 385768837647.0,
+        "net": -267118057.0
       }
     },
     "note": "自營商(自行買賣)金額係指證券自營商自行買賣有價證券之統計。"
@@ -272,9 +272,9 @@
     "sellValueRatio": 45.79
   },
   "sentiment": {
-    "score": 59,
-    "level": "溫熱",
-    "color": "#ffd166",
+    "score": 60,
+    "level": "過熱",
+    "color": "#ff9f43",
     "components": [
       {
         "key": "margin",
@@ -297,208 +297,86 @@
         "label": "散戶反法人",
         "weight": 0.2,
         "score": 65.0,
-        "raw": "散戶法人齊買（齊漲）（法人 +252 億）",
-        "rawValue": 252.1
+        "raw": "散戶法人齊買（齊漲）（法人 +14 億）",
+        "rawValue": 14.2
       },
       {
         "key": "index",
         "label": "大盤助燃",
         "weight": 0.15,
-        "score": 31.4,
-        "raw": "大盤 -0.93%",
-        "rawValue": -0.93
+        "score": 36.2,
+        "raw": "大盤 -0.69%",
+        "rawValue": -0.69
       }
     ],
-    "interpretation": "溫度 59 分（溫熱）：融資餘額日變 +0.69%、當沖成交占比 29.76%、散戶法人齊買（齊漲）（法人 +252 億）。情緒溫熱，多空互搖。",
+    "interpretation": "溫度 60 分（過熱）：融資餘額日變 +0.69%、當沖成交占比 29.76%、散戶法人齊買（齊漲）（法人 +14 億）。散戶情緒偏過熱，追高需小心回吐。",
     "degraded": false,
     "date": "20261201"
   },
   "rankings": {
-    "date": "20261201",
-    "institutionalBuy": [
-      {
-        "code": "1802",
-        "name": "台玻",
-        "netLots": 44590,
-        "changePct": 10.0
-      },
-      {
-        "code": "0050",
-        "name": "元大台灣50",
-        "netLots": 32472,
-        "changePct": 1.03
-      },
-      {
-        "code": "2344",
-        "name": "華邦電",
-        "netLots": 15325,
-        "changePct": 7.02
-      },
-      {
-        "code": "2408",
-        "name": "南亞科",
-        "netLots": 13442,
-        "changePct": 9.01
-      },
-      {
-        "code": "2890",
-        "name": "永豐金",
-        "netLots": 11482,
-        "changePct": 5.11
-      },
-      {
-        "code": "009829",
-        "name": "大華韓國KOSPI50",
-        "netLots": 11385,
-        "changePct": 4.32
-      },
-      {
-        "code": "2313",
-        "name": "華通",
-        "netLots": 10539,
-        "changePct": 9.88
-      },
-      {
-        "code": "3231",
-        "name": "緯創",
-        "netLots": 10141,
-        "changePct": 0.0
-      },
-      {
-        "code": "2892",
-        "name": "第一金",
-        "netLots": 8653,
-        "changePct": 5.87
-      },
-      {
-        "code": "2615",
-        "name": "萬海",
-        "netLots": 8055,
-        "changePct": 4.12
-      }
-    ],
-    "institutionalSell": [
-      {
-        "code": "00919",
-        "name": "群益台灣精選高息",
-        "netLots": -169088,
-        "changePct": 0.03
-      },
-      {
-        "code": "00918",
-        "name": "大華優利高填息30",
-        "netLots": -37638,
-        "changePct": 0.07
-      },
-      {
-        "code": "009816",
-        "name": "凱基台灣TOP50",
-        "netLots": -33999,
-        "changePct": 1.34
-      },
-      {
-        "code": "2002",
-        "name": "中鋼",
-        "netLots": -20035,
-        "changePct": -3.79
-      },
-      {
-        "code": "2887",
-        "name": "台新新光金",
-        "netLots": -17107,
-        "changePct": -1.44
-      },
-      {
-        "code": "009828",
-        "name": "中信台日韓PCB",
-        "netLots": -16240,
-        "changePct": 4.42
-      },
-      {
-        "code": "2880",
-        "name": "華南金",
-        "netLots": -15378,
-        "changePct": -7.17
-      },
-      {
-        "code": "5871",
-        "name": "中租-KY",
-        "netLots": -13315,
-        "changePct": -2.03
-      },
-      {
-        "code": "00878",
-        "name": "國泰永續高股息",
-        "netLots": -13146,
-        "changePct": 0.44
-      },
-      {
-        "code": "00662",
-        "name": "富邦NASDAQ",
-        "netLots": -11628,
-        "changePct": 0.35
-      }
-    ],
+    "date": "20261202",
+    "institutionalBuy": [],
+    "institutionalSell": [],
     "turnoverTop": [
       {
         "code": "2330",
         "name": "台積電",
-        "valueYi": 924.06,
-        "changePct": 0.0
+        "valueYi": 689.59,
+        "changePct": 1.32
       },
       {
         "code": "2454",
         "name": "聯發科",
-        "valueYi": 525.39,
-        "changePct": 4.13
+        "valueYi": 544.28,
+        "changePct": -5.65
+      },
+      {
+        "code": "3037",
+        "name": "欣興",
+        "valueYi": 440.27,
+        "changePct": -2.82
+      },
+      {
+        "code": "3443",
+        "name": "創意",
+        "valueYi": 312.13,
+        "changePct": 3.74
       },
       {
         "code": "2383",
         "name": "台光電",
-        "valueYi": 428.89,
-        "changePct": 4.67
+        "valueYi": 301.42,
+        "changePct": 0.72
       },
       {
-        "code": "3189",
-        "name": "景碩",
-        "valueYi": 334.52,
-        "changePct": 4.84
+        "code": "6213",
+        "name": "聯茂",
+        "valueYi": 272.22,
+        "changePct": 7.72
       },
       {
-        "code": "1303",
-        "name": "南亞",
-        "valueYi": 322.49,
-        "changePct": 3.09
+        "code": "2313",
+        "name": "華通",
+        "valueYi": 262.09,
+        "changePct": 1.57
       },
       {
         "code": "3661",
         "name": "世芯-KY",
-        "valueYi": 256.9,
-        "changePct": 7.09
+        "valueYi": 223.37,
+        "changePct": -7.09
       },
       {
-        "code": "2327",
-        "name": "國巨*",
-        "valueYi": 237.84,
-        "changePct": 3.75
+        "code": "1303",
+        "name": "南亞",
+        "valueYi": 221.56,
+        "changePct": -4.87
       },
       {
-        "code": "2308",
-        "name": "台達電",
-        "valueYi": 216.62,
-        "changePct": 0.0
-      },
-      {
-        "code": "3711",
-        "name": "日月光投控",
-        "valueYi": 204.0,
-        "changePct": 1.42
-      },
-      {
-        "code": "1802",
-        "name": "台玻",
-        "valueYi": 202.08,
-        "changePct": 10.0
+        "code": "3189",
+        "name": "景碩",
+        "valueYi": 201.4,
+        "changePct": -4.45
       }
     ]
   },
@@ -506,164 +384,150 @@
     {
       "code": "2330",
       "name": "台積電",
-      "price": null,
+      "price": 2310.0,
       "yesterday": 2280.0,
       "open": 2340.0,
       "high": 2350.0,
-      "low": 2290.0,
-      "volume": 20193.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:55",
+      "low": 2280.0,
+      "volume": 27937.0,
+      "change": 30.0,
+      "changePct": 1.32,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "2317",
       "name": "鴻海",
-      "price": null,
+      "price": 224.0,
       "yesterday": 226.5,
       "open": 230.0,
       "high": 235.0,
-      "low": 224.0,
-      "volume": 25219.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:14",
+      "low": 223.0,
+      "volume": 32105.0,
+      "change": -2.5,
+      "changePct": -1.1,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "2454",
       "name": "聯發科",
-      "price": null,
+      "price": 3925.0,
       "yesterday": 4160.0,
       "open": 4300.0,
       "high": 4300.0,
-      "low": 3950.0,
-      "volume": 9826.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:06",
+      "low": 3890.0,
+      "volume": 12332.0,
+      "change": -235.0,
+      "changePct": -5.65,
+      "time": "13:30:00",
       "date": "20261202",
       "alerts": [
         {
-          "type": "bias",
-          "label": "5MA乖離 +8.4%"
+          "type": "move",
+          "label": "急跌 -5.7%"
         }
       ]
     },
     {
       "code": "2382",
       "name": "廣達",
-      "price": null,
+      "price": 273.5,
       "yesterday": 276.5,
       "open": 279.0,
       "high": 282.5,
       "low": 272.0,
-      "volume": 6265.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:01",
+      "volume": 9548.0,
+      "change": -3.0,
+      "changePct": -1.08,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "3443",
       "name": "創意",
-      "price": null,
+      "price": 6380.0,
       "yesterday": 6150.0,
       "open": 6565.0,
       "high": 6765.0,
-      "low": 6170.0,
-      "volume": 3928.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:42",
+      "low": 6125.0,
+      "volume": 4618.0,
+      "change": 230.0,
+      "changePct": 3.74,
+      "time": "13:30:00",
       "date": "20261202",
       "alerts": [
         {
-          "type": "move",
-          "label": "急漲 +9.9%"
+          "type": "volume",
+          "label": "爆量 3.9×"
         },
         {
           "type": "bias",
-          "label": "5MA乖離 +12.7%"
+          "label": "5MA乖離 +11.5%"
         }
       ]
     },
     {
       "code": "2603",
       "name": "長榮",
-      "price": 254.0,
+      "price": 256.0,
       "yesterday": 254.0,
       "open": 254.0,
       "high": 256.5,
       "low": 249.0,
-      "volume": 25655.0,
-      "change": 0.0,
-      "changePct": 0.0,
-      "time": "12:45:20",
+      "volume": 35601.0,
+      "change": 2.0,
+      "changePct": 0.79,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "6770",
       "name": "力積電",
-      "price": null,
+      "price": 52.8,
       "yesterday": 55.0,
       "open": 56.8,
       "high": 57.2,
-      "low": 52.8,
-      "volume": 58572.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:45:18",
+      "low": 52.2,
+      "volume": 74300.0,
+      "change": -2.2,
+      "changePct": -4.0,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "3661",
       "name": "世芯-KY",
-      "price": null,
+      "price": 3930.0,
       "yesterday": 4230.0,
       "open": 4380.0,
       "high": 4425.0,
-      "low": 3950.0,
-      "volume": 4326.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:43:55",
+      "low": 3890.0,
+      "volume": 5015.0,
+      "change": -300.0,
+      "changePct": -7.09,
+      "time": "13:30:00",
       "date": "20261202",
       "alerts": [
         {
           "type": "move",
-          "label": "急漲 +7.1%"
-        },
-        {
-          "type": "volume",
-          "label": "爆量 2.1×"
-        },
-        {
-          "type": "bias",
-          "label": "5MA乖離 +10.6%"
+          "label": "急跌 -7.1%"
         }
       ]
     },
     {
       "code": "2615",
       "name": "萬海",
-      "price": null,
+      "price": 105.0,
       "yesterday": 101.0,
       "open": 102.0,
-      "high": 104.0,
+      "high": 105.0,
       "low": 101.0,
-      "volume": 10290.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:01",
-      "date": "20261202",
-      "alerts": [
-        {
-          "type": "volume",
-          "label": "爆量 3.3×"
-        }
-      ]
+      "volume": 14242.0,
+      "change": 4.0,
+      "changePct": 3.96,
+      "time": "13:30:00",
+      "date": "20261202"
     },
     {
       "code": "2881",
@@ -673,100 +537,100 @@
       "open": 140.0,
       "high": 141.5,
       "low": 137.5,
-      "volume": 11402.0,
+      "volume": 16700.0,
       "change": -2.5,
       "changePct": -1.78,
-      "time": "12:44:16",
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "2882",
       "name": "國泰金",
-      "price": null,
+      "price": 102.0,
       "yesterday": 104.0,
       "open": 104.0,
       "high": 104.5,
       "low": 101.5,
-      "volume": 51386.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:01",
+      "volume": 72677.0,
+      "change": -2.0,
+      "changePct": -1.92,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "2891",
       "name": "中信金",
-      "price": null,
+      "price": 66.5,
       "yesterday": 67.7,
       "open": 68.2,
       "high": 69.1,
-      "low": 66.6,
-      "volume": 45987.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:01",
+      "low": 66.5,
+      "volume": 61280.0,
+      "change": -1.2,
+      "changePct": -1.77,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "price": 49.85,
+      "price": 49.0,
       "yesterday": 49.85,
       "open": 49.8,
       "high": 50.7,
-      "low": 49.2,
-      "volume": 60493.0,
-      "change": 0.0,
-      "changePct": 0.0,
-      "time": "12:45:01",
+      "low": 49.0,
+      "volume": 80683.0,
+      "change": -0.85,
+      "changePct": -1.71,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "00878",
       "name": "國泰永續高股息",
-      "price": null,
+      "price": 29.54,
       "yesterday": 29.97,
       "open": 30.47,
       "high": 30.47,
-      "low": 29.6,
-      "volume": 31403.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:14",
+      "low": 29.54,
+      "volume": 43070.0,
+      "change": -0.43,
+      "changePct": -1.43,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "00929",
       "name": "復華台灣科技優息",
-      "price": null,
+      "price": 23.37,
       "yesterday": 23.72,
       "open": 24.05,
       "high": 24.14,
-      "low": 23.3,
-      "volume": 29871.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:43:59",
+      "low": 23.26,
+      "volume": 35560.0,
+      "change": -0.35,
+      "changePct": -1.48,
+      "time": "13:30:00",
       "date": "20261202"
     },
     {
       "code": "00940",
       "name": "元大台灣價值高息",
-      "price": null,
+      "price": 11.48,
       "yesterday": 11.64,
       "open": 11.76,
       "high": 11.8,
       "low": 11.45,
-      "volume": 8498.0,
-      "change": null,
-      "changePct": null,
-      "time": "12:44:03",
+      "volume": 9501.0,
+      "change": -0.16,
+      "changePct": -1.37,
+      "time": "13:30:00",
       "date": "20261202"
     }
   ],
   "analysis": {
     "date": "2026/12/02",
-    "markdown": "### 今日盤勢摘要\n加權指數收於 **41154.13**，下跌 385.91 點 (-0.93%)。\n\n### 三大法人動向\n- **外資**：買超 17.61 億元\n- **投信**：買超 245.84 億元\n- **自營商**：賣超 11.34 億元\n\n### 追蹤個股觀察\n- **強勢**：長榮 (+0.00%)、兆豐金 (+0.00%)、富邦金 (-1.78%)\n- **弱勢**：富邦金 (-1.78%)、兆豐金 (+0.00%)、長榮 (+0.00%)\n\n### 策略提醒\n本報告由規則式模板自動產生，僅供參考。投資決策請結合即時新聞、籌碼面與基本面，並務必設定停損。\n",
+    "markdown": "### 今日盤勢摘要\n加權指數收於 **41252.01**，下跌 288.03 點 (-0.69%)。\n\n### 三大法人動向\n- **外資**：賣超 2.67 億元\n- **投信**：買超 49.01 億元\n- **自營商**：賣超 32.13 億元\n\n### 追蹤個股觀察\n- **強勢**：萬海 (+3.96%)、創意 (+3.74%)、台積電 (+1.32%)\n- **弱勢**：世芯-KY (-7.09%)、聯發科 (-5.65%)、力積電 (-4.00%)\n\n### 策略提醒\n本報告由規則式模板自動產生，僅供參考。投資決策請結合即時新聞、籌碼面與基本面，並務必設定停損。\n",
     "source": "rule-based"
   }
 }
