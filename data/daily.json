@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02 11:18:08 +0800",
+  "generatedAt": "2026-12-02 12:45:48 +0800",
   "timezone": "Asia/Taipei",
   "index": {
     "code": "t00",
     "name": "發行量加權股價指數",
-    "price": 41093.46,
+    "price": 41154.13,
     "yesterday": 41540.04,
     "open": 42262.38,
     "high": 42655.36,
-    "low": 41093.46,
-    "change": -446.58,
-    "changePct": -1.08,
-    "time": "11:16:00",
+    "low": 41051.57,
+    "change": -385.91,
+    "changePct": -0.93,
+    "time": "12:44:00",
     "date": "20261202"
   },
   "historicalIndex": {
@@ -304,9 +304,9 @@
         "key": "index",
         "label": "大盤助燃",
         "weight": 0.15,
-        "score": 28.4,
-        "raw": "大盤 -1.08%",
-        "rawValue": -1.08
+        "score": 31.4,
+        "raw": "大盤 -0.93%",
+        "rawValue": -0.93
       }
     ],
     "interpretation": "溫度 59 分（溫熱）：融資餘額日變 +0.69%、當沖成交占比 29.76%、散戶法人齊買（齊漲）（法人 +252 億）。情緒溫熱，多空互搖。",
@@ -511,10 +511,10 @@
       "open": 2340.0,
       "high": 2350.0,
       "low": 2290.0,
-      "volume": 16587.0,
+      "volume": 20193.0,
       "change": null,
       "changePct": null,
-      "time": "11:16:40",
+      "time": "12:44:55",
       "date": "20261202"
     },
     {
@@ -524,11 +524,11 @@
       "yesterday": 226.5,
       "open": 230.0,
       "high": 235.0,
-      "low": 224.5,
-      "volume": 20729.0,
+      "low": 224.0,
+      "volume": 25219.0,
       "change": null,
       "changePct": null,
-      "time": "11:16:10",
+      "time": "12:44:14",
       "date": "20261202"
     },
     {
@@ -538,11 +538,11 @@
       "yesterday": 4160.0,
       "open": 4300.0,
       "high": 4300.0,
-      "low": 3955.0,
-      "volume": 8598.0,
+      "low": 3950.0,
+      "volume": 9826.0,
       "change": null,
       "changePct": null,
-      "time": "11:17:26",
+      "time": "12:44:06",
       "date": "20261202",
       "alerts": [
         {
@@ -558,11 +558,11 @@
       "yesterday": 276.5,
       "open": 279.0,
       "high": 282.5,
-      "low": 274.0,
-      "volume": 4349.0,
+      "low": 272.0,
+      "volume": 6265.0,
       "change": null,
       "changePct": null,
-      "time": "11:15:55",
+      "time": "12:44:01",
       "date": "20261202"
     },
     {
@@ -572,11 +572,11 @@
       "yesterday": 6150.0,
       "open": 6565.0,
       "high": 6765.0,
-      "low": 6200.0,
-      "volume": 3390.0,
+      "low": 6170.0,
+      "volume": 3928.0,
       "change": null,
       "changePct": null,
-      "time": "11:16:30",
+      "time": "12:44:42",
       "date": "20261202",
       "alerts": [
         {
@@ -592,15 +592,15 @@
     {
       "code": "2603",
       "name": "長榮",
-      "price": null,
+      "price": 254.0,
       "yesterday": 254.0,
       "open": 254.0,
       "high": 256.5,
-      "low": 250.0,
-      "volume": 15285.0,
-      "change": null,
-      "changePct": null,
-      "time": "11:17:01",
+      "low": 249.0,
+      "volume": 25655.0,
+      "change": 0.0,
+      "changePct": 0.0,
+      "time": "12:45:20",
       "date": "20261202"
     },
     {
@@ -610,11 +610,11 @@
       "yesterday": 55.0,
       "open": 56.8,
       "high": 57.2,
-      "low": 53.1,
-      "volume": 46952.0,
+      "low": 52.8,
+      "volume": 58572.0,
       "change": null,
       "changePct": null,
-      "time": "11:16:58",
+      "time": "12:45:18",
       "date": "20261202"
     },
     {
@@ -624,11 +624,11 @@
       "yesterday": 4230.0,
       "open": 4380.0,
       "high": 4425.0,
-      "low": 3955.0,
-      "volume": 3847.0,
+      "low": 3950.0,
+      "volume": 4326.0,
       "change": null,
       "changePct": null,
-      "time": "11:17:02",
+      "time": "12:43:55",
       "date": "20261202",
       "alerts": [
         {
@@ -653,10 +653,10 @@
       "open": 102.0,
       "high": 104.0,
       "low": 101.0,
-      "volume": 8153.0,
+      "volume": 10290.0,
       "change": null,
       "changePct": null,
-      "time": "11:17:41",
+      "time": "12:44:01",
       "date": "20261202",
       "alerts": [
         {
@@ -668,15 +668,15 @@
     {
       "code": "2881",
       "name": "富邦金",
-      "price": null,
+      "price": 138.0,
       "yesterday": 140.5,
       "open": 140.0,
       "high": 141.5,
-      "low": 138.0,
-      "volume": 7254.0,
-      "change": null,
-      "changePct": null,
-      "time": "11:17:46",
+      "low": 137.5,
+      "volume": 11402.0,
+      "change": -2.5,
+      "changePct": -1.78,
+      "time": "12:44:16",
       "date": "20261202"
     },
     {
@@ -687,10 +687,10 @@
       "open": 104.0,
       "high": 104.5,
       "low": 101.5,
-      "volume": 29552.0,
+      "volume": 51386.0,
       "change": null,
       "changePct": null,
-      "time": "11:17:11",
+      "time": "12:44:01",
       "date": "20261202"
     },
     {
@@ -700,25 +700,25 @@
       "yesterday": 67.7,
       "open": 68.2,
       "high": 69.1,
-      "low": 67.0,
-      "volume": 31354.0,
+      "low": 66.6,
+      "volume": 45987.0,
       "change": null,
       "changePct": null,
-      "time": "11:17:41",
+      "time": "12:44:01",
       "date": "20261202"
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "price": null,
+      "price": 49.85,
       "yesterday": 49.85,
       "open": 49.8,
       "high": 50.7,
       "low": 49.2,
-      "volume": 39307.0,
-      "change": null,
-      "changePct": null,
-      "time": "11:16:46",
+      "volume": 60493.0,
+      "change": 0.0,
+      "changePct": 0.0,
+      "time": "12:45:01",
       "date": "20261202"
     },
     {
@@ -728,11 +728,11 @@
       "yesterday": 29.97,
       "open": 30.47,
       "high": 30.47,
-      "low": 29.61,
-      "volume": 22528.0,
+      "low": 29.6,
+      "volume": 31403.0,
       "change": null,
       "changePct": null,
-      "time": "11:17:39",
+      "time": "12:44:14",
       "date": "20261202"
     },
     {
@@ -743,10 +743,10 @@
       "open": 24.05,
       "high": 24.14,
       "low": 23.3,
-      "volume": 24312.0,
+      "volume": 29871.0,
       "change": null,
       "changePct": null,
-      "time": "11:17:23",
+      "time": "12:43:59",
       "date": "20261202"
     },
     {
@@ -756,17 +756,17 @@
       "yesterday": 11.64,
       "open": 11.76,
       "high": 11.8,
-      "low": 11.46,
-      "volume": 7475.0,
+      "low": 11.45,
+      "volume": 8498.0,
       "change": null,
       "changePct": null,
-      "time": "11:17:34",
+      "time": "12:44:03",
       "date": "20261202"
     }
   ],
   "analysis": {
     "date": "2026/12/02",
-    "markdown": "### 今日盤勢摘要\n加權指數收於 **41093.46**，下跌 446.58 點 (-1.08%)。\n\n### 三大法人動向\n- **外資**：買超 17.61 億元\n- **投信**：買超 245.84 億元\n- **自營商**：賣超 11.34 億元\n\n### 追蹤個股觀察\n- 個股報價尚在更新中。\n\n### 策略提醒\n本報告由規則式模板自動產生，僅供參考。投資決策請結合即時新聞、籌碼面與基本面，並務必設定停損。\n",
+    "markdown": "### 今日盤勢摘要\n加權指數收於 **41154.13**，下跌 385.91 點 (-0.93%)。\n\n### 三大法人動向\n- **外資**：買超 17.61 億元\n- **投信**：買超 245.84 億元\n- **自營商**：賣超 11.34 億元\n\n### 追蹤個股觀察\n- **強勢**：長榮 (+0.00%)、兆豐金 (+0.00%)、富邦金 (-1.78%)\n- **弱勢**：富邦金 (-1.78%)、兆豐金 (+0.00%)、長榮 (+0.00%)\n\n### 策略提醒\n本報告由規則式模板自動產生，僅供參考。投資決策請結合即時新聞、籌碼面與基本面，並務必設定停損。\n",
     "source": "rule-based"
   }
 }
