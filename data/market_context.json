@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03 07:15:08 +0800",
+  "generatedAt": "2026-12-03 16:00:25 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
@@ -37,29 +37,40 @@
     }
   ],
   "taifexTX": {
-    "contractMonth": null,
-    "date": null,
-    "day": null,
-    "night": null
+    "contractMonth": "202612",
+    "date": "20261202",
+    "day": {
+      "last": 41159.0,
+      "change": -377.0,
+      "changePct": -0.91,
+      "session": "一般"
+    },
+    "night": {
+      "last": 42279.0,
+      "change": 743.0,
+      "changePct": 1.79,
+      "session": "盤後"
+    },
+    "dateIso": "2026-12-02"
   },
   "taiexMA": {
-    "current": 41252.01,
-    "date": "115/12/02",
-    "dateIso": "2026-12-02",
-    "ma5": 40474.3,
-    "ma10": 39196.13,
-    "ma20": 40498.13,
+    "current": 42043.09,
+    "date": "115/12/03",
+    "dateIso": "2026-12-03",
+    "ma5": 41052.55,
+    "ma10": 39557.75,
+    "ma20": 40521.55,
     "above_ma5": true,
     "above_ma10": true,
     "above_ma20": true,
-    "samples": 23
+    "samples": 24
   },
   "signal": {
     "light": "yellow",
     "label": "訊號分歧",
     "message": "參考訊號分歧，進場宜少量分批、控制部位並留意變盤。",
-    "bull": 2,
-    "total": 4
+    "bull": 3,
+    "total": 5
   },
   "disclaimer": "本區塊為美股、台指期與均線等公開數據彙整，僅供參考，不構成投資建議。市場有風險，進出請自負盈虧。"
 }
