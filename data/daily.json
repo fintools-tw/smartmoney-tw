@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08 16:00:26 +0800",
+  "generatedAt": "2026-12-09 02:55:23 +0800",
   "timezone": "Asia/Taipei",
   "index": {
     "code": "t00",
@@ -17,9 +17,9 @@
   },
   "historicalIndex": {
     "date_roc": "115/12/08",
-    "volume_shares": 8478915454.0,
-    "volume_amount": 624595021079.0,
-    "transactions": 3114718.0,
+    "volume_shares": 8514500954.0,
+    "volume_amount": 629935291773.0,
+    "transactions": 3114756.0,
     "close": 38976.81,
     "change": 90.53
   },
@@ -231,8 +231,8 @@
       "date": "2026/12/08",
       "close": 38976.81,
       "change": 90.53,
-      "volume": 8478915454.0,
-      "transactions": 3114718.0
+      "volume": 8514500954.0,
+      "transactions": 3114756.0
     }
   ],
   "institutional": {
@@ -244,61 +244,61 @@
         "net": 1000212841.0
       },
       "投信": {
-        "buy": 8846187082.0,
-        "sell": 13900107492.0,
-        "net": -5053920410.0
+        "buy": 9213184481.0,
+        "sell": 14296269438.0,
+        "net": -5083084957.0
       },
       "外資": {
-        "buy": 280752278008.0,
-        "sell": 305698244040.0,
+        "buy": 285285838104.0,
+        "sell": 310231804136.0,
         "net": -24945966032.0
       }
     },
     "note": "自營商(自行買賣)金額係指證券自營商自行買賣有價證券之統計。"
   },
   "margin": {
-    "date": "20261207",
-    "marginToday": 427640528.0,
-    "marginPrev": 436981938.0,
-    "marginChange": -9341410.0,
-    "marginChangePct": -2.14,
-    "shortToday": 201177.0,
-    "shortPrev": 211508.0
+    "date": "20261208",
+    "marginToday": 429094813.0,
+    "marginPrev": 427640553.0,
+    "marginChange": 1454260.0,
+    "marginChangePct": 0.34,
+    "shortToday": 187338.0,
+    "shortPrev": 201177.0
   },
   "dayTrade": {
-    "date": "20261207",
-    "volumeRatio": 30.78,
-    "buyValueRatio": 44.35,
-    "sellValueRatio": 44.44
+    "date": "20261208",
+    "volumeRatio": 33.18,
+    "buyValueRatio": 49.49,
+    "sellValueRatio": 49.65
   },
   "sentiment": {
-    "score": 31,
-    "level": "觀望",
-    "color": "#00d4aa",
+    "score": 68,
+    "level": "過熱",
+    "color": "#ff9f43",
     "components": [
       {
         "key": "margin",
         "label": "融資槓桿",
         "weight": 0.35,
-        "score": 0.0,
-        "raw": "融資餘額日變 -2.14%",
-        "rawValue": -2.14
+        "score": 58.5,
+        "raw": "融資餘額日變 +0.34%",
+        "rawValue": 0.34
       },
       {
         "key": "daytrade",
         "label": "當沖投機",
         "weight": 0.3,
-        "score": 63.12,
-        "raw": "當沖成交占比 30.78%",
-        "rawValue": 30.78
+        "score": 72.72,
+        "raw": "當沖成交占比 33.18%",
+        "rawValue": 33.18
       },
       {
         "key": "divergence",
         "label": "散戶反法人",
         "weight": 0.2,
-        "score": 20.0,
-        "raw": "散戶法人齊賣（雙殺）（法人 -290 億）",
-        "rawValue": -290.0
+        "score": 90.0,
+        "raw": "散戶追高、法人倒貨（接刀）（法人 -290 億）",
+        "rawValue": -290.29
       },
       {
         "key": "index",
@@ -309,31 +309,153 @@
         "rawValue": 0.23
       }
     ],
-    "interpretation": "溫度 31 分（觀望）：融資餘額日變 -2.14%、當沖成交占比 30.78%、散戶法人齊賣（雙殺）（法人 -290 億）。情緒偏冷，散戶點火不旺。",
+    "interpretation": "溫度 68 分（過熱）：融資餘額日變 +0.34%、當沖成交占比 33.18%、散戶追高、法人倒貨（接刀）（法人 -290 億）。散戶情緒偏過熱，追高需小心回吐。",
     "degraded": false,
-    "date": "20261207"
+    "date": "20261208"
   },
   "rankings": {
     "date": "20261208",
-    "institutionalBuy": [],
-    "institutionalSell": [],
+    "institutionalBuy": [
+      {
+        "code": "3481",
+        "name": "群創",
+        "netLots": 13776,
+        "changePct": 3.5
+      },
+      {
+        "code": "2412",
+        "name": "中華電",
+        "netLots": 8368,
+        "changePct": -0.9
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "netLots": 8330,
+        "changePct": 0.33
+      },
+      {
+        "code": "0052",
+        "name": "富邦科技",
+        "netLots": 6646,
+        "changePct": 0.0
+      },
+      {
+        "code": "6770",
+        "name": "力積電",
+        "netLots": 6411,
+        "changePct": 3.33
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "netLots": 5298,
+        "changePct": 2.07
+      },
+      {
+        "code": "2449",
+        "name": "京元電子",
+        "netLots": 5268,
+        "changePct": -2.49
+      },
+      {
+        "code": "00940",
+        "name": "元大台灣價值高息",
+        "netLots": 4850,
+        "changePct": 1.53
+      },
+      {
+        "code": "2324",
+        "name": "仁寶",
+        "netLots": 4355,
+        "changePct": 3.65
+      },
+      {
+        "code": "00882",
+        "name": "中信中國高股息",
+        "netLots": 3976,
+        "changePct": 0.66
+      }
+    ],
+    "institutionalSell": [
+      {
+        "code": "0050",
+        "name": "元大台灣50",
+        "netLots": -52957,
+        "changePct": -0.38
+      },
+      {
+        "code": "00919",
+        "name": "群益台灣精選高息",
+        "netLots": -45140,
+        "changePct": 0.77
+      },
+      {
+        "code": "009816",
+        "name": "凱基台灣TOP50",
+        "netLots": -37646,
+        "changePct": -0.07
+      },
+      {
+        "code": "2355",
+        "name": "敬鵬",
+        "netLots": -18737,
+        "changePct": 0.9
+      },
+      {
+        "code": "0056",
+        "name": "元大高股息",
+        "netLots": -16049,
+        "changePct": -0.15
+      },
+      {
+        "code": "00878",
+        "name": "國泰永續高股息",
+        "netLots": -15272,
+        "changePct": 0.42
+      },
+      {
+        "code": "00918",
+        "name": "大華優利高填息30",
+        "netLots": -14322,
+        "changePct": 0.75
+      },
+      {
+        "code": "0053",
+        "name": "元大科技市值",
+        "netLots": -12995,
+        "changePct": -7.0
+      },
+      {
+        "code": "1802",
+        "name": "台玻",
+        "netLots": -12493,
+        "changePct": -2.01
+      },
+      {
+        "code": "2330",
+        "name": "台積電",
+        "netLots": -10599,
+        "changePct": -0.47
+      }
+    ],
     "turnoverTop": [
       {
         "code": "2330",
         "name": "台積電",
-        "valueYi": 821.26,
+        "valueYi": 832.93,
         "changePct": -0.47
       },
       {
         "code": "2454",
         "name": "聯發科",
-        "valueYi": 306.07,
+        "valueYi": 326.36,
         "changePct": 1.34
       },
       {
         "code": "3037",
         "name": "欣興",
-        "valueYi": 217.72,
+        "valueYi": 217.9,
         "changePct": -4.65
       },
       {
@@ -363,7 +485,7 @@
       {
         "code": "3443",
         "name": "創意",
-        "valueYi": 142.22,
+        "valueYi": 145.26,
         "changePct": -1.08
       },
       {
@@ -607,8 +729,8 @@
     }
   ],
   "analysis": {
-    "date": "2026/12/08",
-    "markdown": "### 今日盤勢摘要\n加權指數收於 **38976.81**，上漲 90.53 點 (+0.23%)。\n\n### 三大法人動向\n- **外資**：賣超 249.46 億元\n- **投信**：賣超 50.54 億元\n- **自營商**：買超 10.00 億元\n\n### 追蹤個股觀察\n- **強勢**：力積電 (+3.33%)、復華台灣科技優息 (+2.40%)、萬海 (+1.99%)\n- **弱勢**：兆豐金 (-1.94%)、創意 (-1.08%)、台積電 (-0.47%)\n\n### 策略提醒\n本報告由規則式模板自動產生，僅供參考。投資決策請結合即時新聞、籌碼面與基本面，並務必設定停損。\n",
+    "date": "2026/12/09",
+    "markdown": "### 今日盤勢摘要\n加權指數收於 **38976.81**，上漲 90.53 點 (+0.23%)。\n\n### 三大法人動向\n- **外資**：賣超 249.46 億元\n- **投信**：賣超 50.83 億元\n- **自營商**：買超 10.00 億元\n\n### 追蹤個股觀察\n- **強勢**：力積電 (+3.33%)、復華台灣科技優息 (+2.40%)、萬海 (+1.99%)\n- **弱勢**：兆豐金 (-1.94%)、創意 (-1.08%)、台積電 (-0.47%)\n\n### 策略提醒\n本報告由規則式模板自動產生，僅供參考。投資決策請結合即時新聞、籌碼面與基本面，並務必設定停損。\n",
     "source": "rule-based"
   }
 }
