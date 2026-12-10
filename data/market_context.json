@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10 07:15:06 +0800",
+  "generatedAt": "2026-12-10 16:00:33 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
@@ -38,32 +38,32 @@
   ],
   "taifexTX": {
     "contractMonth": "202612",
-    "date": "20261208",
+    "date": "20261209",
     "day": {
-      "last": 39069.0,
-      "change": 158.0,
-      "changePct": 0.41,
+      "last": 38633.0,
+      "change": -410.0,
+      "changePct": -1.05,
       "session": "一般"
     },
     "night": {
-      "last": 38534.0,
-      "change": -377.0,
-      "changePct": -0.97,
+      "last": 38942.0,
+      "change": -101.0,
+      "changePct": -0.26,
       "session": "盤後"
     },
-    "dateIso": "2026-12-08"
+    "dateIso": "2026-12-09"
   },
   "taiexMA": {
-    "current": 38633.29,
-    "date": "115/12/09",
-    "dateIso": "2026-12-09",
-    "ma5": 39900.59,
-    "ma10": 40187.44,
-    "ma20": 39977.92,
+    "current": 38880.12,
+    "date": "115/12/10",
+    "dateIso": "2026-12-10",
+    "ma5": 39267.99,
+    "ma10": 40160.27,
+    "ma20": 39767.33,
     "above_ma5": false,
     "above_ma10": false,
     "above_ma20": false,
-    "samples": 28
+    "samples": 29
   },
   "signal": {
     "light": "yellow",
