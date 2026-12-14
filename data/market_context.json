@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12 07:15:08 +0800",
+  "generatedAt": "2026-12-14 16:00:33 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
@@ -54,16 +54,16 @@
     "dateIso": "2026-12-11"
   },
   "taiexMA": {
-    "current": 36814.39,
-    "date": "115/12/11",
-    "dateIso": "2026-12-11",
-    "ma5": 38438.18,
-    "ma10": 39910.9,
-    "ma20": 39424.29,
+    "current": 37028.17,
+    "date": "115/12/14",
+    "dateIso": "2026-12-14",
+    "ma5": 38066.56,
+    "ma10": 39501.77,
+    "ma20": 39223.7,
     "above_ma5": false,
     "above_ma10": false,
     "above_ma20": false,
-    "samples": 30
+    "samples": 31
   },
   "signal": {
     "light": "yellow",
