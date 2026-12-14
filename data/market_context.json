@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14 16:00:33 +0800",
+  "generatedAt": "2026-12-15 07:15:09 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
       "key": "^GSPC",
       "name": "S&P 500",
-      "price": 7066.17,
-      "change": 19.6,
-      "changePct": 0.28,
-      "date": "2026-12-11"
+      "price": 6984.58,
+      "change": -81.59,
+      "changePct": -1.15,
+      "date": "2026-12-14"
     },
     {
       "key": "^IXIC",
       "name": "NASDAQ",
-      "price": 23587.96,
-      "change": 253.62,
-      "changePct": 1.09,
-      "date": "2026-12-11"
+      "price": 23308.75,
+      "change": -279.21,
+      "changePct": -1.18,
+      "date": "2026-12-14"
     },
     {
       "key": "^DJI",
       "name": "道瓊工業",
-      "price": 48993.88,
-      "change": -154.71,
-      "changePct": -0.31,
-      "date": "2026-12-11"
+      "price": 48499.55,
+      "change": -494.33,
+      "changePct": -1.01,
+      "date": "2026-12-14"
     },
     {
       "key": "^SOX",
       "name": "費城半導體",
-      "price": 9167.84,
-      "change": 372.89,
-      "changePct": 4.24,
-      "date": "2026-12-11"
+      "price": 8886.08,
+      "change": -281.76,
+      "changePct": -3.07,
+      "date": "2026-12-14"
     }
   ],
   "taifexTX": {
     "contractMonth": "202612",
-    "date": "20261211",
+    "date": "20261214",
     "day": {
-      "last": 36554.0,
-      "change": -2414.0,
-      "changePct": -6.19,
+      "last": 37066.0,
+      "change": 544.0,
+      "changePct": 1.49,
       "session": "一般"
     },
     "night": {
-      "last": 37695.0,
-      "change": -1273.0,
-      "changePct": -3.27,
+      "last": 37301.0,
+      "change": 779.0,
+      "changePct": 2.13,
       "session": "盤後"
     },
-    "dateIso": "2026-12-11"
+    "dateIso": "2026-12-14"
   },
   "taiexMA": {
     "current": 37028.17,
@@ -66,10 +66,10 @@
     "samples": 31
   },
   "signal": {
-    "light": "yellow",
-    "label": "訊號分歧",
-    "message": "參考訊號分歧，進場宜少量分批、控制部位並留意變盤。",
-    "bull": 2,
+    "light": "red",
+    "label": "環境偏空",
+    "message": "多數參考訊號偏空，進場宜少量分批、控制部位並嚴設停損。",
+    "bull": 1,
     "total": 5
   },
   "disclaimer": "本區塊為美股、台指期與均線等公開數據彙整，僅供參考，不構成投資建議。市場有風險，進出請自負盈虧。"
