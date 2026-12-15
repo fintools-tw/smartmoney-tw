@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15 10:25:29 +0800",
+  "generatedAt": "2026-12-15 11:53:30 +0800",
   "timezone": "Asia/Taipei",
   "index": {
     "code": "t00",
     "name": "發行量加權股價指數",
-    "price": 36194.39,
+    "price": 36142.0,
     "yesterday": 37028.17,
     "open": 36560.97,
     "high": 36694.53,
     "low": 35980.87,
-    "change": -833.78,
-    "changePct": -2.25,
-    "time": "10:24:00",
+    "change": -886.17,
+    "changePct": -2.39,
+    "time": "11:52:00",
     "date": "20261215"
   },
   "historicalIndex": {
@@ -304,9 +304,9 @@
         "key": "index",
         "label": "大盤助燃",
         "weight": 0.15,
-        "score": 5.0,
-        "raw": "大盤 -2.25%",
-        "rawValue": -2.25
+        "score": 2.2,
+        "raw": "大盤 -2.39%",
+        "rawValue": -2.39
       }
     ],
     "interpretation": "溫度 37 分（觀望）：融資餘額日變 -0.98%、當沖成交占比 31.15%、法人吸籌、散戶逃（偏冷）（法人 +225 億）。情緒偏冷，散戶點火不旺。",
@@ -511,24 +511,24 @@
       "open": 2000.0,
       "high": 2015.0,
       "low": 1995.0,
-      "volume": 15241.0,
+      "volume": 18908.0,
       "change": null,
       "changePct": null,
-      "time": "10:24:50",
+      "time": "11:52:00",
       "date": "20261215"
     },
     {
       "code": "2317",
       "name": "鴻海",
-      "price": null,
+      "price": 205.0,
       "yesterday": 209.0,
       "open": 206.0,
       "high": 209.5,
-      "low": 206.0,
-      "volume": 9928.0,
-      "change": null,
-      "changePct": null,
-      "time": "10:24:00",
+      "low": 205.0,
+      "volume": 15331.0,
+      "change": -4.0,
+      "changePct": -1.91,
+      "time": "11:52:00",
       "date": "20261215"
     },
     {
@@ -538,11 +538,11 @@
       "yesterday": 3450.0,
       "open": 3395.0,
       "high": 3485.0,
-      "low": 3340.0,
-      "volume": 3020.0,
+      "low": 3330.0,
+      "volume": 4411.0,
       "change": null,
       "changePct": null,
-      "time": "10:24:01",
+      "time": "11:52:35",
       "date": "20261215"
     },
     {
@@ -552,11 +552,11 @@
       "yesterday": 265.0,
       "open": 265.0,
       "high": 265.5,
-      "low": 262.5,
-      "volume": 2111.0,
+      "low": 260.5,
+      "volume": 3183.0,
       "change": null,
       "changePct": null,
-      "time": "10:23:58",
+      "time": "11:51:53",
       "date": "20261215"
     },
     {
@@ -567,10 +567,10 @@
       "open": 5780.0,
       "high": 6325.0,
       "low": 5780.0,
-      "volume": 1515.0,
+      "volume": 1884.0,
       "change": null,
       "changePct": null,
-      "time": "10:24:37",
+      "time": "11:52:52",
       "date": "20261215"
     },
     {
@@ -581,10 +581,10 @@
       "open": 249.0,
       "high": 251.0,
       "low": 243.0,
-      "volume": 3628.0,
+      "volume": 5359.0,
       "change": null,
       "changePct": null,
-      "time": "10:23:56",
+      "time": "11:52:01",
       "date": "20261215"
     },
     {
@@ -595,10 +595,10 @@
       "open": 45.0,
       "high": 46.2,
       "low": 43.8,
-      "volume": 25108.0,
+      "volume": 31015.0,
       "change": null,
       "changePct": null,
-      "time": "10:23:58",
+      "time": "11:51:57",
       "date": "20261215"
     },
     {
@@ -609,10 +609,10 @@
       "open": 3965.0,
       "high": 4175.0,
       "low": 3920.0,
-      "volume": 2460.0,
+      "volume": 3215.0,
       "change": null,
       "changePct": null,
-      "time": "10:23:57",
+      "time": "11:52:02",
       "date": "20261215",
       "alerts": [
         {
@@ -624,15 +624,15 @@
     {
       "code": "2615",
       "name": "萬海",
-      "price": 97.4,
+      "price": 97.3,
       "yesterday": 100.0,
       "open": 99.0,
       "high": 100.0,
       "low": 96.6,
-      "volume": 4960.0,
-      "change": -2.6,
-      "changePct": -2.6,
-      "time": "10:24:00",
+      "volume": 6902.0,
+      "change": -2.7,
+      "changePct": -2.7,
+      "time": "11:51:57",
       "date": "20261215"
     },
     {
@@ -641,12 +641,12 @@
       "price": null,
       "yesterday": 120.5,
       "open": 119.0,
-      "high": 119.5,
+      "high": 121.0,
       "low": 117.0,
-      "volume": 9889.0,
+      "volume": 15080.0,
       "change": null,
       "changePct": null,
-      "time": "10:23:58",
+      "time": "11:52:00",
       "date": "20261215"
     },
     {
@@ -657,10 +657,10 @@
       "open": 93.0,
       "high": 93.0,
       "low": 90.8,
-      "volume": 8135.0,
+      "volume": 13024.0,
       "change": null,
       "changePct": null,
-      "time": "10:24:01",
+      "time": "11:52:01",
       "date": "20261215"
     },
     {
@@ -671,10 +671,10 @@
       "open": 56.1,
       "high": 57.2,
       "low": 56.0,
-      "volume": 12901.0,
+      "volume": 20158.0,
       "change": null,
       "changePct": null,
-      "time": "10:23:56",
+      "time": "11:52:01",
       "date": "20261215"
     },
     {
@@ -683,12 +683,12 @@
       "price": null,
       "yesterday": 47.1,
       "open": 47.2,
-      "high": 47.75,
+      "high": 47.85,
       "low": 46.4,
-      "volume": 6325.0,
+      "volume": 10968.0,
       "change": null,
       "changePct": null,
-      "time": "10:25:04",
+      "time": "11:52:01",
       "date": "20261215"
     },
     {
@@ -698,11 +698,11 @@
       "yesterday": 27.47,
       "open": 27.29,
       "high": 27.33,
-      "low": 27.02,
-      "volume": 31608.0,
+      "low": 27.0,
+      "volume": 57975.0,
       "change": null,
       "changePct": null,
-      "time": "10:23:57",
+      "time": "11:51:59",
       "date": "20261215"
     },
     {
@@ -713,10 +713,10 @@
       "open": 21.95,
       "high": 22.04,
       "low": 21.57,
-      "volume": 24293.0,
+      "volume": 29836.0,
       "change": null,
       "changePct": null,
-      "time": "10:23:59",
+      "time": "11:52:32",
       "date": "20261215"
     },
     {
@@ -727,16 +727,16 @@
       "open": 10.75,
       "high": 10.78,
       "low": 10.62,
-      "volume": 2847.0,
+      "volume": 4417.0,
       "change": null,
       "changePct": null,
-      "time": "10:24:04",
+      "time": "11:52:08",
       "date": "20261215"
     }
   ],
   "analysis": {
     "date": "2026/12/15",
-    "markdown": "### 今日盤勢摘要\n加權指數收於 **36194.39**，下跌 833.78 點 (-2.25%)。\n\n### 三大法人動向\n- **外資**：買超 249.07 億元\n- **投信**：賣超 20.83 億元\n- **自營商**：賣超 3.56 億元\n\n### 追蹤個股觀察\n- **強勢**：萬海 (-2.60%)\n\n### 策略提醒\n本報告由規則式模板自動產生，僅供參考。投資決策請結合即時新聞、籌碼面與基本面，並務必設定停損。\n",
+    "markdown": "### 今日盤勢摘要\n加權指數收於 **36142.00**，下跌 886.17 點 (-2.39%)。\n\n### 三大法人動向\n- **外資**：買超 249.07 億元\n- **投信**：賣超 20.83 億元\n- **自營商**：賣超 3.56 億元\n\n### 追蹤個股觀察\n- **強勢**：鴻海 (-1.91%)、萬海 (-2.70%)\n\n### 策略提醒\n本報告由規則式模板自動產生，僅供參考。投資決策請結合即時新聞、籌碼面與基本面，並務必設定停損。\n",
     "source": "rule-based"
   }
 }
