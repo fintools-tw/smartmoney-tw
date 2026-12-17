@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17 07:15:07 +0800",
+  "generatedAt": "2026-12-17 16:00:27 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
@@ -54,22 +54,22 @@
     "dateIso": "2026-12-16"
   },
   "taiexMA": {
-    "current": 36866.52,
-    "date": "115/12/16",
-    "dateIso": "2026-12-16",
-    "ma5": 37138.25,
-    "ma10": 38519.42,
-    "ma20": 38857.78,
-    "above_ma5": false,
-    "above_ma10": false,
+    "current": 38267.23,
+    "date": "115/12/17",
+    "dateIso": "2026-12-17",
+    "ma5": 37015.67,
+    "ma10": 38141.83,
+    "ma20": 38849.79,
+    "above_ma5": true,
+    "above_ma10": true,
     "above_ma20": false,
-    "samples": 33
+    "samples": 34
   },
   "signal": {
-    "light": "yellow",
-    "label": "訊號分歧",
-    "message": "參考訊號分歧，進場宜少量分批、控制部位並留意變盤。",
-    "bull": 2,
+    "light": "green",
+    "label": "環境偏多",
+    "message": "多數參考訊號偏多，環境偏多；仍建議分批進場、嚴控部位。",
+    "bull": 4,
     "total": 5
   },
   "disclaimer": "本區塊為美股、台指期與均線等公開數據彙整，僅供參考，不構成投資建議。市場有風險，進出請自負盈虧。"
