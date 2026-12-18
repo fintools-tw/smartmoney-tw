@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18 16:00:30 +0800",
+  "generatedAt": "2026-12-19 07:15:07 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
       "key": "^GSPC",
       "name": "S&P 500",
-      "price": 7196.6,
-      "change": 222.52,
-      "changePct": 3.19,
-      "date": "2026-12-17"
+      "price": 7301.33,
+      "change": 104.73,
+      "changePct": 1.46,
+      "date": "2026-12-18"
     },
     {
       "key": "^IXIC",
       "name": "NASDAQ",
-      "price": 24420.18,
-      "change": 971.68,
-      "changePct": 4.14,
-      "date": "2026-12-17"
+      "price": 24888.18,
+      "change": 468.0,
+      "changePct": 1.92,
+      "date": "2026-12-18"
     },
     {
       "key": "^DJI",
       "name": "道瓊工業",
-      "price": 48973.79,
-      "change": 1057.37,
-      "changePct": 2.21,
-      "date": "2026-12-17"
+      "price": 49574.63,
+      "change": 600.84,
+      "changePct": 1.23,
+      "date": "2026-12-18"
     },
     {
       "key": "^SOX",
       "name": "費城半導體",
-      "price": 10180.03,
-      "change": 810.1,
-      "changePct": 8.65,
-      "date": "2026-12-17"
+      "price": 10194.41,
+      "change": 14.38,
+      "changePct": 0.14,
+      "date": "2026-12-18"
     }
   ],
   "taifexTX": {
     "contractMonth": "202701",
-    "date": "20261217",
+    "date": "20261218",
     "day": {
-      "last": 38529.0,
-      "change": 1615.0,
-      "changePct": 4.38,
+      "last": 38757.0,
+      "change": 220.0,
+      "changePct": 0.57,
       "session": "一般"
     },
     "night": {
-      "last": 37849.0,
-      "change": 935.0,
-      "changePct": 2.53,
+      "last": 40075.0,
+      "change": 1538.0,
+      "changePct": 3.99,
       "session": "盤後"
     },
-    "dateIso": "2026-12-17"
+    "dateIso": "2026-12-18"
   },
   "taiexMA": {
     "current": 38437.38,
