@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24 07:15:07 +0800",
+  "generatedAt": "2026-12-24 16:17:12 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
       "key": "^GSPC",
       "name": "S&P 500",
       "price": 7378.44,
-      "change": 29.28,
-      "changePct": 0.4,
+      "change": 60.37,
+      "changePct": 0.82,
       "date": "2026-12-23"
     },
     {
       "key": "^IXIC",
       "name": "NASDAQ",
       "price": 25028.96,
-      "change": 11.68,
-      "changePct": 0.05,
+      "change": 282.98,
+      "changePct": 1.14,
       "date": "2026-12-23"
     },
     {
       "key": "^DJI",
       "name": "道瓊工業",
       "price": 50106.46,
-      "change": 306.63,
-      "changePct": 0.62,
+      "change": 325.23,
+      "changePct": 0.65,
       "date": "2026-12-23"
     },
     {
       "key": "^SOX",
       "name": "費城半導體",
-      "price": 9831.26,
-      "change": -294.36,
-      "changePct": -2.91,
+      "price": 9831.27,
+      "change": 168.63,
+      "changePct": 1.75,
       "date": "2026-12-23"
     }
   ],
@@ -54,22 +54,22 @@
     "dateIso": "2026-12-23"
   },
   "taiexMA": {
-    "current": 37271.13,
-    "date": "115/12/23",
-    "dateIso": "2026-12-23",
-    "ma5": 38432.78,
-    "ma10": 37785.52,
-    "ma20": 38986.48,
+    "current": 38040.02,
+    "date": "115/12/24",
+    "dateIso": "2026-12-24",
+    "ma5": 38387.34,
+    "ma10": 37701.51,
+    "ma20": 38930.89,
     "above_ma5": false,
-    "above_ma10": false,
+    "above_ma10": true,
     "above_ma20": false,
-    "samples": 38
+    "samples": 39
   },
   "signal": {
-    "light": "red",
-    "label": "環境偏空",
-    "message": "多數參考訊號偏空，進場宜少量分批、控制部位並嚴設停損。",
-    "bull": 1,
+    "light": "yellow",
+    "label": "訊號分歧",
+    "message": "參考訊號分歧，進場宜少量分批、控制部位並留意變盤。",
+    "bull": 3,
     "total": 5
   },
   "disclaimer": "本區塊為美股、台指期與均線等公開數據彙整，僅供參考，不構成投資建議。市場有風險，進出請自負盈虧。"
