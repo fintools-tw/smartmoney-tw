@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28 16:01:03 +0800",
+  "generatedAt": "2026-12-28 16:15:34 +0800",
   "timezone": "Asia/Taipei",
   "index": {
     "code": "t00",
@@ -315,8 +315,130 @@
   },
   "rankings": {
     "date": "20261228",
-    "institutionalBuy": [],
-    "institutionalSell": [],
+    "institutionalBuy": [
+      {
+        "code": "00712",
+        "name": "復華富時不動產",
+        "netLots": 10880,
+        "changePct": 0.9
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "netLots": 8019,
+        "changePct": 4.43
+      },
+      {
+        "code": "5388",
+        "name": "中磊",
+        "netLots": 5815,
+        "changePct": 2.74
+      },
+      {
+        "code": "2451",
+        "name": "創見",
+        "netLots": 5406,
+        "changePct": 0.17
+      },
+      {
+        "code": "2851",
+        "name": "中再保",
+        "netLots": 4751,
+        "changePct": 9.98
+      },
+      {
+        "code": "4938",
+        "name": "和碩",
+        "netLots": 3940,
+        "changePct": 6.44
+      },
+      {
+        "code": "009836",
+        "name": "華南永昌娛樂科技",
+        "netLots": 3936,
+        "changePct": 0.0
+      },
+      {
+        "code": "8926",
+        "name": "台汽電",
+        "netLots": 3930,
+        "changePct": 1.39
+      },
+      {
+        "code": "2353",
+        "name": "宏碁",
+        "netLots": 3815,
+        "changePct": 1.57
+      },
+      {
+        "code": "3481",
+        "name": "群創",
+        "netLots": 3542,
+        "changePct": -1.64
+      }
+    ],
+    "institutionalSell": [
+      {
+        "code": "009816",
+        "name": "凱基台灣TOP50",
+        "netLots": -23376,
+        "changePct": -0.69
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "netLots": -21019,
+        "changePct": -1.24
+      },
+      {
+        "code": "00919",
+        "name": "群益台灣精選高息",
+        "netLots": -19484,
+        "changePct": -0.73
+      },
+      {
+        "code": "0056",
+        "name": "元大高股息",
+        "netLots": -18336,
+        "changePct": -0.22
+      },
+      {
+        "code": "00878",
+        "name": "國泰永續高股息",
+        "netLots": -15652,
+        "changePct": -0.32
+      },
+      {
+        "code": "2105",
+        "name": "正新",
+        "netLots": -15470,
+        "changePct": -6.68
+      },
+      {
+        "code": "0050",
+        "name": "元大台灣50",
+        "netLots": -11753,
+        "changePct": -0.45
+      },
+      {
+        "code": "0053",
+        "name": "元大科技市值",
+        "netLots": -9082,
+        "changePct": -0.08
+      },
+      {
+        "code": "00662",
+        "name": "富邦NASDAQ",
+        "netLots": -8857,
+        "changePct": -0.34
+      },
+      {
+        "code": "00929",
+        "name": "復華台灣科技優息",
+        "netLots": -8306,
+        "changePct": -0.61
+      }
+    ],
     "turnoverTop": [
       {
         "code": "2330",
