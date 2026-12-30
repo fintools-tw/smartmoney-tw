@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30 16:16:06 +0800",
+  "generatedAt": "2026-12-31 07:15:09 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
       "key": "^GSPC",
       "name": "S&P 500",
-      "price": 7393.4,
-      "change": -25.57,
-      "changePct": -0.34,
-      "date": "2026-12-29"
+      "price": 7331.44,
+      "change": -61.96,
+      "changePct": -0.84,
+      "date": "2026-12-30"
     },
     {
       "key": "^IXIC",
       "name": "NASDAQ",
-      "price": 24936.33,
-      "change": -154.3,
-      "changePct": -0.61,
-      "date": "2026-12-29"
+      "price": 24729.82,
+      "change": -206.51,
+      "changePct": -0.83,
+      "date": "2026-12-30"
     },
     {
       "key": "^DJI",
       "name": "道瓊工業",
-      "price": 50455.94,
-      "change": -25.98,
-      "changePct": -0.05,
-      "date": "2026-12-29"
+      "price": 49962.51,
+      "change": -493.43,
+      "changePct": -0.98,
+      "date": "2026-12-30"
     },
     {
       "key": "^SOX",
       "name": "費城半導體",
-      "price": 9634.8,
-      "change": -190.27,
-      "changePct": -1.94,
-      "date": "2026-12-29"
+      "price": 9491.35,
+      "change": -143.45,
+      "changePct": -1.49,
+      "date": "2026-12-30"
     }
   ],
   "taifexTX": {
     "contractMonth": "202701",
-    "date": "20261229",
+    "date": "20261230",
     "day": {
-      "last": 39062.0,
-      "change": 1079.0,
-      "changePct": 2.84,
+      "last": 39205.0,
+      "change": 126.0,
+      "changePct": 0.32,
       "session": "一般"
     },
     "night": {
-      "last": 38627.0,
-      "change": 644.0,
-      "changePct": 1.7,
+      "last": 38709.0,
+      "change": -370.0,
+      "changePct": -0.95,
       "session": "盤後"
     },
-    "dateIso": "2026-12-29"
+    "dateIso": "2026-12-30"
   },
   "taiexMA": {
     "current": 39075.91,
@@ -69,7 +69,7 @@
     "light": "yellow",
     "label": "訊號分歧",
     "message": "參考訊號分歧，進場宜少量分批、控制部位並留意變盤。",
-    "bull": 3,
+    "bull": 2,
     "total": 5
   },
   "disclaimer": "本區塊為美股、台指期與均線等公開數據彙整，僅供參考，不構成投資建議。市場有風險，進出請自負盈虧。"
