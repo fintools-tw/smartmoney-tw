@@ -1,57 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31 16:16:40 +0800",
+  "generatedAt": "2027-01-01 07:15:07 +0800",
   "timezone": "Asia/Taipei",
   "usIndices": [
     {
       "key": "^GSPC",
       "name": "S&P 500",
-      "price": 7331.44,
-      "change": -61.96,
-      "changePct": -0.84,
-      "date": "2026-12-30"
+      "price": 7265.61,
+      "change": -65.83,
+      "changePct": -0.9,
+      "date": "2026-12-31"
     },
     {
       "key": "^IXIC",
       "name": "NASDAQ",
-      "price": 24729.82,
-      "change": -206.51,
-      "changePct": -0.83,
-      "date": "2026-12-30"
+      "price": 24493.17,
+      "change": -236.65,
+      "changePct": -0.96,
+      "date": "2026-12-31"
     },
     {
       "key": "^DJI",
       "name": "道瓊工業",
-      "price": 49962.51,
-      "change": -493.43,
-      "changePct": -0.98,
-      "date": "2026-12-30"
+      "price": 49520.78,
+      "change": -441.73,
+      "changePct": -0.88,
+      "date": "2026-12-31"
     },
     {
       "key": "^SOX",
       "name": "費城半導體",
-      "price": 9491.35,
-      "change": -143.45,
-      "changePct": -1.49,
-      "date": "2026-12-30"
+      "price": 9339.92,
+      "change": -151.43,
+      "changePct": -1.6,
+      "date": "2026-12-31"
     }
   ],
   "taifexTX": {
     "contractMonth": "202701",
-    "date": "20261230",
+    "date": "20261231",
     "day": {
-      "last": 39205.0,
-      "change": 126.0,
-      "changePct": 0.32,
+      "last": 38870.0,
+      "change": -320.0,
+      "changePct": -0.82,
       "session": "一般"
     },
     "night": {
-      "last": 38709.0,
-      "change": -370.0,
-      "changePct": -0.95,
+      "last": 38470.0,
+      "change": -720.0,
+      "changePct": -1.84,
       "session": "盤後"
     },
-    "dateIso": "2026-12-30"
+    "dateIso": "2026-12-31"
   },
   "taiexMA": {
     "current": 38835.27,
@@ -63,7 +63,7 @@
     "above_ma5": true,
     "above_ma10": true,
     "above_ma20": true,
-    "samples": 43
+    "samples": 22
   },
   "signal": {
     "light": "yellow",
