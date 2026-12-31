@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31 16:07:08 +0800",
+  "generatedAt": "2026-12-31 16:16:37 +0800",
   "timezone": "Asia/Taipei",
   "index": {
     "code": "t00",
@@ -315,8 +315,130 @@
   },
   "rankings": {
     "date": "20261231",
-    "institutionalBuy": [],
-    "institutionalSell": [],
+    "institutionalBuy": [
+      {
+        "code": "2610",
+        "name": "華航",
+        "netLots": 13805,
+        "changePct": 4.49
+      },
+      {
+        "code": "2618",
+        "name": "長榮航",
+        "netLots": 8325,
+        "changePct": 2.74
+      },
+      {
+        "code": "2634",
+        "name": "漢翔",
+        "netLots": 7431,
+        "changePct": 8.56
+      },
+      {
+        "code": "2451",
+        "name": "創見",
+        "netLots": 6629,
+        "changePct": 2.66
+      },
+      {
+        "code": "009828",
+        "name": "中信台日韓PCB",
+        "netLots": 5946,
+        "changePct": -0.48
+      },
+      {
+        "code": "4540",
+        "name": "全球傳動",
+        "netLots": 5761,
+        "changePct": 9.89
+      },
+      {
+        "code": "00882",
+        "name": "中信中國高股息",
+        "netLots": 4752,
+        "changePct": 0.37
+      },
+      {
+        "code": "6443",
+        "name": "元晶",
+        "netLots": 4224,
+        "changePct": 4.77
+      },
+      {
+        "code": "2332",
+        "name": "友訊",
+        "netLots": 3939,
+        "changePct": 0.75
+      },
+      {
+        "code": "00940",
+        "name": "元大台灣價值高息",
+        "netLots": 3854,
+        "changePct": 0.61
+      }
+    ],
+    "institutionalSell": [
+      {
+        "code": "2801",
+        "name": "彰銀",
+        "netLots": -28275,
+        "changePct": -0.87
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "netLots": -27604,
+        "changePct": 0.0
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "netLots": -26898,
+        "changePct": -0.69
+      },
+      {
+        "code": "2887",
+        "name": "台新新光金",
+        "netLots": -22488,
+        "changePct": -2.7
+      },
+      {
+        "code": "00919",
+        "name": "群益台灣精選高息",
+        "netLots": -20437,
+        "changePct": -0.64
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "netLots": -19453,
+        "changePct": -6.44
+      },
+      {
+        "code": "2892",
+        "name": "第一金",
+        "netLots": -18495,
+        "changePct": 0.15
+      },
+      {
+        "code": "2883",
+        "name": "凱基金",
+        "netLots": -17419,
+        "changePct": -4.95
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "netLots": -15500,
+        "changePct": 0.46
+      },
+      {
+        "code": "0056",
+        "name": "元大高股息",
+        "netLots": -15221,
+        "changePct": -0.66
+      }
+    ],
     "turnoverTop": [
       {
         "code": "2330",
